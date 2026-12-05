@@ -1,6 +1,14 @@
 {
-  "lastAddedKST": "2026-12-04",
+  "lastAddedKST": "2026-12-05",
   "items": [
+    {
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+      "date": "2026-12-01",
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "source": "Google 검색센터",
+      "category": "seo",
+      "addedOnKST": "2026-12-05"
+    },
     {
       "title": "How to be heard within the AI search conversation",
       "date": "2026-12-01",
@@ -88,14 +96,6 @@
       "source": "Google 검색센터",
       "category": "seo",
       "addedOnKST": "2026-10-31"
-    },
-    {
-      "title": "Inside the Three New AI innovations in Ads Ranking Improving your Ad Performance",
-      "date": "2026-10-28",
-      "url": "https://www.facebook.com/business/news/three-new-ai-innovations-in-ads-ranking",
-      "source": "Meta for Business",
-      "category": "sns",
-      "addedOnKST": "2026-10-30"
     }
   ],
   "notes": "One official headline link per day maximum. Original analysis requires editorial approval."
