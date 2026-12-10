@@ -1,6 +1,14 @@
 {
-  "lastAddedKST": "2026-12-05",
+  "lastAddedKST": "2026-12-10",
   "items": [
+    {
+      "title": "Generative AI performance data and platform properties in the Search Console API",
+      "date": "2026-12-09",
+      "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "source": "Google 검색센터",
+      "category": "seo",
+      "addedOnKST": "2026-12-10"
+    },
     {
       "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
       "date": "2026-12-01",
@@ -88,14 +96,6 @@
       "source": "Google Ads",
       "category": "google",
       "addedOnKST": "2026-11-01"
-    },
-    {
-      "title": "Supporting a shared AI training control for websites",
-      "date": "2026-10-30",
-      "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
-      "source": "Google 검색센터",
-      "category": "seo",
-      "addedOnKST": "2026-10-31"
     }
   ],
   "notes": "One official headline link per day maximum. Original analysis requires editorial approval."
