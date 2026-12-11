@@ -1,6 +1,14 @@
 {
-  "lastAddedKST": "2026-12-10",
+  "lastAddedKST": "2026-12-11",
   "items": [
+    {
+      "title": "More Ways To Get Work Done And Grow Your Small Business With Muse",
+      "date": "2026-12-10",
+      "url": "https://www.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse",
+      "source": "Meta for Business",
+      "category": "sns",
+      "addedOnKST": "2026-12-11"
+    },
     {
       "title": "Generative AI performance data and platform properties in the Search Console API",
       "date": "2026-12-09",
@@ -88,14 +96,6 @@
       "source": "Google Ads",
       "category": "google",
       "addedOnKST": "2026-11-02"
-    },
-    {
-      "title": "Ads in AI Mode expand to new markets.",
-      "date": "2026-10-28",
-      "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
-      "source": "Google Ads",
-      "category": "google",
-      "addedOnKST": "2026-11-01"
     }
   ],
   "notes": "One official headline link per day maximum. Original analysis requires editorial approval."
