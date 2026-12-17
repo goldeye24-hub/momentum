@@ -1,6 +1,14 @@
 {
-  "lastAddedKST": "2026-12-12",
+  "lastAddedKST": "2026-12-17",
   "items": [
+    {
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "date": "2026-12-16",
+      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "source": "Google Ads",
+      "category": "google",
+      "addedOnKST": "2026-12-17"
+    },
     {
       "title": "Spark new demand in 2027 with December’s Demand Gen Drop.",
       "date": "2026-12-10",
@@ -88,14 +96,6 @@
       "source": "Google 검색센터",
       "category": "seo",
       "addedOnKST": "2026-11-12"
-    },
-    {
-      "title": "Search Central Live in Zurich is back!",
-      "date": "2026-11-04",
-      "url": "https://developers.google.com/search/blog/2026/11/search-central-live-zurich-2026",
-      "source": "Google 검색센터",
-      "category": "seo",
-      "addedOnKST": "2026-11-05"
     }
   ],
   "notes": "One official headline link per day maximum. Original analysis requires editorial approval."
