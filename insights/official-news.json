@@ -1,6 +1,14 @@
 {
-  "lastAddedKST": "2026-12-17",
+  "lastAddedKST": "2026-12-23",
   "items": [
+    {
+      "title": "From Output to Outcome: Transforming Marketing Science in the Era of AI",
+      "date": "2026-12-22",
+      "url": "https://www.facebook.com/business/news/transforming-marketing-science-in-the-era-of-ai",
+      "source": "Meta for Business",
+      "category": "sns",
+      "addedOnKST": "2026-12-23"
+    },
     {
       "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
       "date": "2026-12-16",
@@ -88,14 +96,6 @@
       "source": "Meta for Business",
       "category": "sns",
       "addedOnKST": "2026-11-13"
-    },
-    {
-      "title": "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
-      "date": "2026-11-11",
-      "url": "https://developers.google.com/search/blog/2026/11/crawling-cdn",
-      "source": "Google 검색센터",
-      "category": "seo",
-      "addedOnKST": "2026-11-12"
     }
   ],
   "notes": "One official headline link per day maximum. Original analysis requires editorial approval."
