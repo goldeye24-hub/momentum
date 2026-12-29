@@ -1,6 +1,14 @@
 {
-  "lastAddedKST": "2026-12-24",
+  "lastAddedKST": "2026-12-29",
   "items": [
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "date": "2026-12-28",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google Ads",
+      "category": "google",
+      "addedOnKST": "2026-12-29"
+    },
     {
       "title": "Q5 Marketing for Mobile Game Developers: 2026 Update",
       "date": "2026-12-23",
@@ -88,14 +96,6 @@
       "source": "Google 검색센터",
       "category": "seo",
       "addedOnKST": "2026-11-17"
-    },
-    {
-      "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads.",
-      "date": "2026-11-12",
-      "url": "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/",
-      "source": "Google Ads",
-      "category": "google",
-      "addedOnKST": "2026-11-14"
     }
   ],
   "notes": "One official headline link per day maximum. Original analysis requires editorial approval."
