@@ -18,32 +18,32 @@
     },
     {
       "source": "/lab/index.html",
-      "destination": "/",
+      "destination": "/momentum/lab.html",
       "permanent": true
     },
     {
       "source": "/lab",
-      "destination": "/",
+      "destination": "/momentum/lab.html",
       "permanent": true
     },
     {
       "source": "/lab/",
-      "destination": "/",
+      "destination": "/momentum/lab.html",
       "permanent": true
     },
     {
       "source": "/about/index.html",
-      "destination": "/",
+      "destination": "/momentum/about.html",
       "permanent": true
     },
     {
       "source": "/about",
-      "destination": "/",
+      "destination": "/momentum/about.html",
       "permanent": true
     },
     {
       "source": "/about/",
-      "destination": "/",
+      "destination": "/momentum/about.html",
       "permanent": true
     },
     {
@@ -123,197 +123,197 @@
     },
     {
       "source": "/services/websites/franchise/index.html",
-      "destination": "/",
+      "destination": "/local/website-design.html",
       "permanent": true
     },
     {
       "source": "/services/websites/franchise",
-      "destination": "/",
+      "destination": "/local/website-design.html",
       "permanent": true
     },
     {
       "source": "/services/websites/franchise/",
-      "destination": "/",
+      "destination": "/local/website-design.html",
       "permanent": true
     },
     {
       "source": "/services/websites/index.html",
-      "destination": "/",
+      "destination": "/local/website-design.html",
       "permanent": true
     },
     {
       "source": "/services/websites",
-      "destination": "/",
+      "destination": "/local/website-design.html",
       "permanent": true
     },
     {
       "source": "/services/websites/",
-      "destination": "/",
+      "destination": "/local/website-design.html",
       "permanent": true
     },
     {
       "source": "/services/viral/index.html",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/viral",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/viral/",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/sns/index.html",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/sns",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/sns/",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/search-ads/index.html",
-      "destination": "/",
+      "destination": "/local/search-ads.html",
       "permanent": true
     },
     {
       "source": "/services/search-ads",
-      "destination": "/",
+      "destination": "/local/search-ads.html",
       "permanent": true
     },
     {
       "source": "/services/search-ads/",
-      "destination": "/",
+      "destination": "/local/search-ads.html",
       "permanent": true
     },
     {
       "source": "/services/reviews/index.html",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/reviews",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/reviews/",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/press/index.html",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/press",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/press/",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/place-seo/index.html",
-      "destination": "/",
+      "destination": "/local/place-registration.html",
       "permanent": true
     },
     {
       "source": "/services/place-seo",
-      "destination": "/",
+      "destination": "/local/place-registration.html",
       "permanent": true
     },
     {
       "source": "/services/place-seo/",
-      "destination": "/",
+      "destination": "/local/place-registration.html",
       "permanent": true
     },
     {
       "source": "/services/photography/index.html",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/photography",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/photography/",
-      "destination": "/",
+      "destination": "/local/services.html",
       "permanent": true
     },
     {
       "source": "/services/open-package/index.html",
-      "destination": "/",
+      "destination": "/local/products.html",
       "permanent": true
     },
     {
       "source": "/services/open-package",
-      "destination": "/",
+      "destination": "/local/products.html",
       "permanent": true
     },
     {
       "source": "/services/open-package/",
-      "destination": "/",
+      "destination": "/local/products.html",
       "permanent": true
     },
     {
       "source": "/services/education/index.html",
-      "destination": "/",
+      "destination": "/local/education.html",
       "permanent": true
     },
     {
       "source": "/services/education",
-      "destination": "/",
+      "destination": "/local/education.html",
       "permanent": true
     },
     {
       "source": "/services/education/",
-      "destination": "/",
+      "destination": "/local/education.html",
       "permanent": true
     },
     {
       "source": "/services/creative/index.html",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/creative",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/creative/",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/ad-planning/index.html",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/ad-planning",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
       "source": "/services/ad-planning/",
-      "destination": "/",
+      "destination": "/momentum/expertise.html",
       "permanent": true
     },
     {
@@ -591,6 +591,96 @@
       "source": "/admin/designs/",
       "destination": "/admin/research/",
       "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/momentum",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/momentum/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/momentum/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/local/index.html",
+      "destination": "/local/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/momentum/expertise.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/momentum/expertise.html",
+      "permanent": true
+    },
+    {
+      "source": "/websites",
+      "destination": "/local/website-design.html",
+      "permanent": true
+    },
+    {
+      "source": "/websites/",
+      "destination": "/local/website-design.html",
+      "permanent": true
+    },
+    {
+      "source": "/products",
+      "destination": "/local/products.html",
+      "permanent": true
+    },
+    {
+      "source": "/products/",
+      "destination": "/local/products.html",
+      "permanent": true
+    },
+    {
+      "source": "/education",
+      "destination": "/local/education.html",
+      "permanent": true
+    },
+    {
+      "source": "/education/",
+      "destination": "/local/education.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/momentum/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/momentum/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/consult",
+      "destination": "/momentum/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/consult/",
+      "destination": "/momentum/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug",
+      "destination": "/local/products.html",
+      "permanent": true
     }
   ],
   "rewrites": [
