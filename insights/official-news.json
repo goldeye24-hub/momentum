@@ -1,6 +1,14 @@
 {
-  "lastAddedKST": "2026-12-29",
+  "lastAddedKST": "2026-12-30",
   "items": [
+    {
+      "title": "Thank you, 2026! (With extra confetti and rubber chickens!)",
+      "date": "2026-12-29",
+      "url": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+      "source": "Google 검색센터",
+      "category": "seo",
+      "addedOnKST": "2026-12-30"
+    },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "date": "2026-12-28",
@@ -88,14 +96,6 @@
       "source": "Google Ads",
       "category": "google",
       "addedOnKST": "2026-11-19"
-    },
-    {
-      "title": "New filtering and reporting capabilities in the Search Analytics API",
-      "date": "2026-11-16",
-      "url": "https://developers.google.com/search/blog/2026/11/search-analytics-api-update",
-      "source": "Google 검색센터",
-      "category": "seo",
-      "addedOnKST": "2026-11-17"
     }
   ],
   "notes": "One official headline link per day maximum. Original analysis requires editorial approval."
